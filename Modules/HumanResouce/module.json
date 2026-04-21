@@ -1,0 +1,11 @@
+{
+    "name": "HumanResouce",
+    "alias": "humanresouce",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\HumanResouce\\Providers\\HumanResouceServiceProvider"
+    ],
+    "files": []
+}
